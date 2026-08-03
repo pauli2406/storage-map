@@ -6,6 +6,14 @@
 
 <p align="center">See what is filling your Mac — before it fills up.</p>
 
+<p align="center">
+  <a href="https://storage-map.mpochert.chatgpt.site">Product website</a>
+  ·
+  <a href="PRIVACY.md">Privacy</a>
+  ·
+  <a href="SUPPORT.md">Support</a>
+</p>
+
 Storage Map is a private, native disk-space analyzer for Apple Silicon Macs. It watches available capacity from the menu bar, keeps a 90-day local history, maps the folders consuming your disk, and helps you clean them up safely.
 
 The Mac App Store release is being prepared as a **€9.99 one-time purchase**. No subscription, account, tracking, or cloud service.
